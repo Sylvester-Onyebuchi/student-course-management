@@ -1,0 +1,32 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "name": "Sylvester Onah",
+            "email": "sonyebuch@tvz.hr",
+            "course": "Programming Web Application",
+            "year": 2
+        },
+        {
+            "id": 2,
+            "name": "Luka Modrić",
+            "email": "luka@tvz.hr",
+            "course": "Introduction to Programming",
+            "year": 1
+        },
+        {
+            "id": 3,
+            "name": "Mateo Kovačić",
+            "email": "mateo@tvz.hr",
+            "course": "Advanced Database",
+            "year": 3
+        },
+        {
+            "id": 4,
+            "name": "Alan Simec",
+            "email": "simec@tvz.hr",
+            "course": "XML and JSON",
+            "year": 2
+        }
+    ]
+}

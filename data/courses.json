@@ -1,0 +1,34 @@
+{
+    "courses": [
+        {
+            "id": 1,
+            "name": "Introduction to Programming",
+            "description": "Learn the basic of C programming",
+            "year": 1
+        },
+        {
+            "id": 2,
+            "name": "Programming Web Application",
+            "description": "Build interactive websites using HTML, CSS, and PHP.",
+            "year": 2
+        },
+        {
+            "id": 3,
+            "name": "Databases",
+            "description": "Understand storing and organizing data for applications.",
+            "year": 2
+        },
+        {
+            "id": 4,
+            "name": "Advanced Database",
+            "description": "Learn the beyond the basics of databases",
+            "year": 3
+        },
+        {
+            "id": 5,
+            "name": "XML and JSON",
+            "description": "Learn structured data using XML documents and JSON objects",
+            "year": 2
+        }
+    ]
+}

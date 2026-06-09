@@ -1,0 +1,9 @@
+Ime i prezime: Sylvester Onah
+Naziv predmeta: Podatkovna povezanost i digitalna infrastruktura
+Naziv projekta: Student Course Management System
+
+Link na GitHub repozitorij:
+https://github.com/Sylvester-Onyebuchi/student-course-management
+
+Link na YouTube video:
+https://youtu.be/6T1mk0cXEsE

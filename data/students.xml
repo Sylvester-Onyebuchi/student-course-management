@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+  <student id="1">
+    <name>Sylvester Onah</name>
+    <email>sonyebuch@tvz.hr</email>
+    <course>Programming Web Application</course>
+    <year>2</year>
+  </student>
+  <student id="2">
+    <name>Luka Modrić</name>
+    <email>luka@tvz.hr</email>
+    <course>Introduction to Programming</course>
+    <year>1</year>
+  </student>
+  <student id="3">
+    <name>Mateo Kovačić</name>
+    <email>mateo@tvz.hr</email>
+    <course>Advanced Database</course>
+    <year>3</year>
+  </student>
+  <student id="4">
+    <name>Alan Simec</name>
+    <email>simec@tvz.hr</email>
+    <course>XML and JSON</course>
+    <year>2</year>
+  </student>
+</students>
