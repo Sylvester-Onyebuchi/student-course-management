@@ -3,7 +3,7 @@ $xmlFile = __DIR__ . "/data/students.xml";
 $jsonFile = __DIR__ . "/data/students.json";
 $courseJsonFile = __DIR__ . "/data/courses.json";
 
-/* Initialize storage directory and payload structures if missing */
+
 if (!is_dir(__DIR__ . "/data")) {
     mkdir(__DIR__ . "/data", 0777, true);
 }
@@ -14,7 +14,6 @@ if (!file_exists($jsonFile)) {
     file_put_contents($jsonFile, json_encode(["students" => []], JSON_PRETTY_PRINT));
 }
 if (!file_exists($courseJsonFile)) {
-    // Default initial seed data with target years
     $defaultCourses = [
         ["id" => 1, "name" => "XML and JSON", "description" => "Learn structured data using XML documents and JSON objects.", "year" => 1],
         ["id" => 2, "name" => "Web Technologies", "description" => "Build interactive websites using HTML, CSS, and JavaScript.", "year" => 2],
@@ -23,9 +22,7 @@ if (!file_exists($courseJsonFile)) {
     file_put_contents($courseJsonFile, json_encode(["courses" => $defaultCourses], JSON_PRETTY_PRINT));
 }
 
-/**
- * Load Students
- */
+
 function loadStudents($xmlFile) {
     $students = [];
     if (!file_exists($xmlFile)) return $students;
@@ -44,9 +41,7 @@ function loadStudents($xmlFile) {
     return $students;
 }
 
-/**
- * Save Students
- */
+
 function saveStudents($xmlFile, $jsonFile, $students) {
     $students = array_values($students);
 
@@ -68,7 +63,7 @@ function saveStudents($xmlFile, $jsonFile, $students) {
     $dom->appendChild($root);
     $dom->save($xmlFile);
 
-    // Save JSON
+   
     $jsonData = ["students" => []];
     foreach ($students as $student) {
         $jsonData["students"][] = [
@@ -82,18 +77,14 @@ function saveStudents($xmlFile, $jsonFile, $students) {
     file_put_contents($jsonFile, json_encode($jsonData, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
 }
 
-/**
- * Load Dynamic Courses from JSON
- */
+
 function loadCourses($courseJsonFile) {
     if (!file_exists($courseJsonFile)) return [];
     $data = json_decode(file_get_contents($courseJsonFile), true);
     return $data["courses"] ?? [];
 }
 
-/**
- * Save Dynamic Courses to JSON
- */
+
 function saveCourses($courseJsonFile, $courses) {
     $courses = array_values($courses);
     $data = ["courses" => $courses];
